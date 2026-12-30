@@ -1,0 +1,6 @@
+Source: original_sky_only (dataset/volodya/photo_2_2026-11-14_11-49-24.jpg)
+Colormap: viridis | Hotspot Outline: red
+Hottest Sky Spot Center: (494, 519) [38.6% from left, 54.1% from top]
+Peak Sky Luminance: 255/255 (100.0%)
+Hotspot Cluster Area: 823 px (0.10% of sky)
+Original Color at Peak (RGB): (255, 255, 251)

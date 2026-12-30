@@ -1,0 +1,5 @@
+run.txt
+dataset/
+__pycache__
+.venv/
+skyseg.onnx

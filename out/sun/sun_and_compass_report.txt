@@ -1,0 +1,15 @@
+Source: dataset/volodya/photo_2_2026-11-14_11-49-24.jpg
+Verdict: SUN DETECTED (Diffused / Cloud-Veiled)
+Sun Present: YES (Confidence: 66.7%)
+Sun Candidate Center: (502, 518) [39.2% from left, 54.0% from top]
+Frame Center Pixel: (640, 480) | Camera HFOV: 65.36 deg (auto-calibrated (sun+horizon))
+Frame Center Compass Bearing: 239.98 deg (WSW - West-Southwest)
+Astronomical Sun Azimuth: 231.89 deg (SW - Southwest)
+Center Offset vs Sun: 8.09 deg RIGHT of Sun
+Camera Pitch (center vs horizon): +10.51 deg | Horizon Roll: -3.62 deg
+Visual Sun Elevation above Horizon: +8.75 deg | Astronomical Solar Elevation: +8.75 deg
+Peak Core Luminance: 254.0/255 | Sky Median: 129.0/255 | Spike: +125.0
+Local Clipped Core (>=245): 0.092% of sky
+Radial Alignment: -0.003 (2/4 quadrants) | Falloff: 82.4
+Warm Halo (R - B): -0.8 | Glow Aspect Ratio: 1.00 | Peak RGB: (255, 252, 248)
+Subscores -> Core: 0.97, Contrast: 1.00, Radial: 0.00, Falloff: 0.50, Compactness: 1.00, Halo: 0.14, LumGate: 1.00, Shape: 1.00, AstroGeom: 1.00

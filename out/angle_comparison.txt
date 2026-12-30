@@ -1,0 +1,4 @@
+Source: dataset/volodya/photo_2_2026-11-14_11-49-24.jpg
+1. Original -> First: (0, 706) | Last: (1279, 625) | Angle: -3.6237 deg
+2. Noisy    -> First: (796, 683) | Last: (1131, 664) | Angle: -3.2461 deg (drift: 0.3776 deg)
+3. Denoised -> First: (0, 706) | Last: (1279, 625) | Angle: -3.6237 deg (drift: 0.0000 deg)
